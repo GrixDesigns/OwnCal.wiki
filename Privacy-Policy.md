@@ -1,8 +1,8 @@
-# SimpleCal Privacy Policy
+# OwnCal Privacy Policy
 
 Effective date: 06Sep2026
 
-SimpleCal ("the app") is a calorie-logging application. This policy describes how the app handles your data. The short version: **the app collects no data, has no account system, contains no ads or analytics, and stores everything locally on your device.**
+OwnCal ("the app") is a calorie-logging application. This policy describes how the app handles your data. The short version: **the app collects no data, has no account system, contains no ads or analytics, and stores everything locally on your device.**
 
 ## Data we collect
 None. The app does not collect, transmit, or store any usage analytics, crash reports, advertising identifiers, or any other data about you. There is no account and no server operated by us that the app talks to.
